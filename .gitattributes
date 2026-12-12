@@ -1,0 +1,8 @@
+*.ogg binary
+*.png binary
+*.json text eol=lf
+*.mcmeta text eol=lf
+*.lang text eol=lf
+*.md text eol=lf
+*.txt -text whitespace=cr-at-eol
+.gitattributes text eol=lf

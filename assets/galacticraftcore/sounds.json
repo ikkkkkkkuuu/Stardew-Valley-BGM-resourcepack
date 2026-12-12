@@ -1,0 +1,70 @@
+{
+  "galacticraft.musicSpace": {
+    "category": "music",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:records/ward",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/stardew/starshoot",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/near_the_planet_core",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/emilydream",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/creative/creative4",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/nether/nether1",
+        "stream": true,
+        "volume": 0.952
+      },
+      {
+        "name": "minecraft:music/game/nether/nether3",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/junimostarsong",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/night_market",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/submarine_song",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/piano1",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/piano2",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/piano3",
+        "stream": true
+      },
+      {
+        "name": "minecraft:records/blocks",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/movie_nature",
+        "stream": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "music.game.end": {
+    "category": "music",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:records/ward",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/near_the_planet_core",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/emilydream",
+        "stream": true
+      },
+      {
+        "name": "minecraft:records/blocks",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/nether/nether1",
+        "stream": true,
+        "volume": 0.952
+      },
+      {
+        "name": "minecraft:music/stardew/wizardsong",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/creative/creative4",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/submarine_song",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/nether/nether4",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/spirits_eve",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/junimokart_ghostmusic",
+        "stream": true
+      }
+    ]
+  },
+  "music.game.end.dragoncalm": {
+    "category": "music",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:music/stardew/near_the_planet_core",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/nether/nether1",
+        "stream": true,
+        "volume": 0.952
+      },
+      {
+        "name": "minecraft:music/stardew/overcast",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/of_dwarves",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/junimokart_ghostmusic",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/xor",
+        "stream": true
+      }
+    ]
+  },
+  "music.game.end.dragonangry": {
+    "category": "music",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:music/game/end/boss",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/volcanomines2",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/tribal",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/of_dwarves",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/end/end",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/junimokart_ghostmusic",
+        "stream": true
+      }
+    ]
+  }
+}

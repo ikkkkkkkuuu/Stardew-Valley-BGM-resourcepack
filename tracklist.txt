@@ -1,0 +1,361 @@
+﻿星露谷物语音乐  /  GT New Horizons 2.9.2
+
+共 109 个独立音频，合计 162:48（分:秒）。曲目按场景随机播放，场景之间共用部分录音。
+音源来自本机 Stardew Valley 1.6.15 与原资源包。音乐由 ConcernedApe 创作，原包由 MusicalPenguin、Blije Computer 制作。
+主世界与创造模式提高了四季主题的播放概率。很短的循环乐段有限重复后淡出。
+
+场景曲库
+
+主菜单　6 首
+主世界　69 首
+创造模式　106 首
+下界　13 首
+末地　11 首
+末影龙战斗　6 首
+终幕　1 首
+太空　15 首
+
+唱片机
+
+mall      美好回忆  /  Pleasant Memory
+far       腌菜罐拉格泰姆  /  Pickle Jar Rag
+13        雨中静谧  /  A Stillness in the Rain
+cat       绿意与金色的大地  /  Land of Green and Gold
+ward      观星者  /  Starwatcher
+wait      山姆的乐队（电子）  /  Sam's Band (Electronic)
+stal      山姆的乐队（重金属）  /  Sam's Band (Heavy)
+strad     山姆的乐队（流行）  /  Sam's Band (Pop)
+mellohi   山姆的乐队（蓝草）  /  Sam's Band (Bluegrass)
+chirp     钢琴独奏  /  Piano Solo
+blocks    回声  /  Echos
+11        浣熊之歌  /  Raccoon Song
+
+曲目索引
+标记为常规场景，另有末地扩展与五种下界群系的独立选曲。
+
+001   2:40   秋季（鬼魂混音）  /  Fall (Ghost Synth)
+      主世界、创造   ·   music/game/nuance1.ogg
+
+002   2:52   秋季（渡鸦降临）  /  Fall (Raven’s Descent)
+      主世界、创造   ·   music/game/nuance2.ogg
+
+003   3:36   秋季（蘑菇的味道）  /  Fall (The Smell Of Mushroom)
+      主世界、创造   ·   music/game/hal4.ogg
+
+004   3:59   春天（外面的世界很精彩）  /  Spring (It's A Big World Outside)
+      主世界、创造   ·   music/game/calm1.ogg
+
+005   4:23   春天（山谷再次充满生机）  /  Spring (The Valley Comes Alive)
+      主世界、创造   ·   music/game/calm2.ogg
+
+006   4:08   春季（野山葵果酱）  /  Spring (Wild Horseradish Jam)
+      主世界、创造   ·   music/game/calm3.ogg
+
+007   3:31   夏季（自然渐强）  /  Summer (Nature's Crescendo)
+      主世界、创造   ·   music/game/hal1.ogg
+
+008   3:41   夏季（霞光漫天）  /  Summer (The Sun Can Bend An Orange Sky)
+      主世界、创造   ·   music/game/hal2.ogg
+
+009   3:25   夏季（热带）  /  Summer (Tropicala)
+      主世界、创造   ·   music/game/hal3.ogg
+
+010   3:07   冬季（远古）  /  Winter (Ancient)
+      主世界、创造、太空   ·   music/game/piano3.ogg
+
+011   3:20   冬季（冰之夜曲）  /  Winter (Nocturne Of Ice)
+      主世界、创造、太空   ·   music/game/piano1.ogg
+
+012   2:54   冬季（风也会停歇）  /  Winter (The Wind Can Be Still)
+      主世界、创造、太空   ·   music/game/piano2.ogg
+
+013   0:51   别世一瞥  /  A Glimpse Of The Other World
+      主世界、创造、末地   ·   music/stardew/wizardsong.ogg
+
+014   1:57   金色明星的诞生  /  A Golden Star Is Born
+      主世界、创造、太空   ·   music/stardew/junimostarsong.ogg
+
+015   1:07   雨中静谧  /  A Stillness in the Rain
+      主世界、创造   ·   records/13.ogg
+
+016   0:49   独自休息，享用清茶  /  Alone With Relaxing Tea
+      主世界、创造   ·   music/stardew/sunroom.ogg
+
+017   1:07   毛茛旋律  /  Buttercup Melody
+      主世界、创造   ·   music/game/creative/creative5.ogg
+
+018   2:08   卡利科沙漠  /  Calico Desert
+      主世界、创造   ·   music/stardew/wavy.ogg
+
+019   1:33   云之国  /  Cloud Country
+      菜单、主世界、创造   ·   music/menu/menu2.ogg
+
+020   0:49   乡村商店  /  Country Shop
+      主世界、创造   ·   music/stardew/marnieshop.ogg
+
+021   1:53   月光水母之舞  /  Dance Of The Moonlight Jellies
+      主世界、创造、末地、太空   ·   music/game/creative/creative4.ogg
+
+022   1:55   远方传来的班卓琴声  /  Distant Banjo
+      主世界、创造   ·   music/game/creative/creative3.ogg
+
+023   0:57   梦幻  /  Dreamscape
+      主世界、创造、末地、太空   ·   music/stardew/emilydream.ogg
+
+024   0:46   回声  /  Echos
+      主世界、创造、末地、太空   ·   records/blocks.ogg
+
+025   1:30   探索我们充满活力的世界  /  Exploring Our Vibrant World
+      主世界、创造、太空   ·   music/stardew/movie_nature.ogg
+
+026   0:53   节日游戏  /  Festival Game
+      主世界、创造   ·   music/stardew/ticktock.ogg
+
+027   0:29   花舞节  /  Flower Dance
+      主世界、创造   ·   music/stardew/flowerdance.ogg
+
+028   1:46   欢乐节  /  Fun Festival
+      主世界、创造   ·   music/stardew/event1.ogg
+
+029   2:40   姜岛  /  Ginger Island
+      主世界、创造   ·   music/stardew/islandmusic.ogg
+
+030   1:05   祖父的主题  /  Grandpa's Theme
+      菜单、主世界、创造   ·   music/menu/menu3.ogg
+
+031   1:15   葡萄柚的天空  /  Grapefruit Sky
+      主世界、创造   ·   music/stardew/kindadumbautumn.ogg
+
+032   0:42   葡萄柚天空（春之意面混音）  /  Grapefruit Sky (Pasta Primavera Mix)
+      主世界、创造   ·   music/stardew/harveys_theme_jazz.ogg
+
+033   2:02   从林深处  /  In The Deep Woods
+      主世界、创造   ·   music/stardew/woodstheme.ogg
+
+034   0:55   轻松活泼  /  Jaunty
+      主世界、创造   ·   music/stardew/jaunty.ogg
+
+035   1:27   绿意与金色的大地  /  Land of Green and Gold
+      主世界、创造   ·   records/cat.ogg
+
+036   0:43   雷欧之歌  /  Leo's Song
+      主世界、创造   ·   music/stardew/sad_kid.ogg
+
+037   0:50   图书馆和博物馆  /  Library And Museum
+      主世界、创造   ·   music/stardew/librarytheme.ogg
+
+038   1:21   卢奥节  /  Luau Festival
+      主世界、创造   ·   music/stardew/event2.ogg
+
+039   0:51   马龙的主题曲  /  Marlon's Theme
+      主世界、创造   ·   music/stardew/marlonstheme.ogg
+
+040   1:10   美人鱼  /  Mermaid
+      主世界、创造   ·   music/stardew/mermaidsong.ogg
+
+041   1:28   矿井（深处的闪光）  /  Mines (A Flicker In The Deep)
+      主世界、创造、下界   ·   music/game/nether/nether2.ogg
+
+042   1:47   矿井（布）  /  Mines (Cloth)
+      主世界、创造、下界   ·   music/stardew/cloth.ogg
+
+043   2:55   矿井（水晶钟）  /  Mines (Crystal Bells)
+      主世界、创造、下界、末地、太空   ·   music/game/nether/nether1.ogg
+
+044   1:44   矿井（冰柱）  /  Mines (Icicles)
+      主世界、创造、下界、末地   ·   music/game/nether/nether4.ogg
+
+045   1:48   矿井（神奇的鞋）  /  Mines (Magical Shoes)
+      主世界、创造、下界   ·   music/stardew/overcast.ogg
+
+046   1:47   矿井（星块状）  /  Mines (Star Lumpy)
+      主世界、创造、下界、太空   ·   music/game/nether/nether3.ogg
+
+047   0:53   电影院  /  Movie Theater
+      主世界、创造   ·   music/stardew/movietheater.ogg
+
+048   1:17   音乐盒之歌  /  Music Box Song
+      主世界、创造   ·   music/game/end/credits.ogg
+
+049   2:12   夜市  /  Night Market
+      主世界、创造、太空   ·   music/stardew/night_market.ogg
+
+050   2:20   鹈鹕镇  /  Pelican Town
+      菜单、主世界、创造   ·   music/game/creative/creative1.ogg
+
+051   1:08   腌菜罐拉格泰姆  /  Pickle Jar Rag
+      主世界、创造   ·   records/far.ogg
+
+052   0:48   海盗主题曲  /  Pirate Theme
+      主世界、创造   ·   music/stardew/pirate_theme.ogg
+
+053   0:57   好玩的  /  Playful
+      主世界、创造   ·   music/game/creative/creative2.ogg
+
+054   1:03   美好回忆  /  Pleasant Memory
+      主世界、创造   ·   records/mall.ogg
+
+055   0:39   蜗牛教授的收音机  /  Professor Snail's Radio
+      主世界、创造   ·   music/stardew/fieldofficetentmusic.ogg
+
+056   0:58   浣熊之歌  /  Raccoon Song
+      主世界、创造   ·   records/11.ogg
+
+057   1:08   钢琴小调  /  Sappy Piano
+      主世界、创造   ·   music/stardew/sappypiano.ogg
+
+058   1:51   安顿  /  Settling In
+      菜单、主世界、创造   ·   music/menu/menu4.ogg
+
+059   1:11   谢恩的主题曲  /  Shane's Theme
+      主世界、创造   ·   music/stardew/shanetheme.ogg
+
+060   2:47   羽毛之歌  /  Song Of Feathers
+      主世界、创造   ·   music/stardew/emilytheme.ogg
+
+061   1:42   星露谷展会主题  /  Stardew Valley Fair Theme
+      主世界、创造   ·   music/stardew/fallfest.ogg
+
+062   1:01   射星  /  Starshoot
+      主世界、创造、太空   ·   music/stardew/starshoot.ogg
+
+063   1:42   观星者  /  Starwatcher
+      主世界、创造、末地、太空   ·   records/ward.ogg
+
+064   0:58   潜艇  /  Submarine
+      主世界、创造、末地、太空   ·   music/stardew/submarine_song.ogg
+
+065   0:47   欢乐祝尼魔主题  /  The Happy Junimo Show Theme
+      主世界、创造   ·   music/stardew/sam_acoustic1.ogg
+
+066   1:26   星之果实酒吧  /  The Stardrop Saloon
+      主世界、创造   ·   music/game/creative/creative6.ogg
+
+067   0:30   祖祖城特快列车主题  /  The Zuzu City Express Theme
+      主世界、创造   ·   music/stardew/movie_classic.ogg
+
+068   0:31   婚礼主题曲  /  Wedding Theme
+      主世界、创造   ·   music/stardew/wedding.ogg
+
+069   1:12   冬季庆典  /  Winter Festival
+      主世界、创造   ·   music/stardew/christmastheme.ogg
+
+070   0:27   过去的暗角  /  A Dark Corner Of The Past
+      创造   ·   music/stardew/sadpiano.ogg
+
+071   0:21   一个悲伤的故事  /  A Sad Story
+      创造   ·   music/stardew/desolate.ogg
+
+072   0:32   有氧健身课  /  Aerobics Class
+      创造   ·   music/stardew/aerobics.ogg
+
+073   0:22   考古小调  /  Archaeo
+      创造   ·   music/stardew/archaeo.ogg
+
+074   0:32   乐队练习  /  Band Practice
+      创造   ·   music/stardew/sampractice.ogg
+
+075   0:33   鼓点  /  Big Drums
+      创造   ·   music/stardew/bigdrums.ogg
+
+076   0:32   抓娃娃机  /  Crane Game
+      创造   ·   music/stardew/crane_game.ogg
+
+077   0:28   抓娃娃机（抓到了！）  /  Crane Game (It's A Catch!)
+      创造   ·   music/stardew/crane_game_fast.ogg
+
+078   1:03   艾米丽之舞  /  Emily's Dance
+      创造   ·   music/stardew/emilydance.ogg
+
+079   1:26   草原王者历险记（决战与尾声）  /  Journey of the Prairie King (Boss & Ending)
+      创造、龙战   ·   music/game/end/end.ogg
+
+080   1:06   草原王者历险记（亡命徒）  /  Journey of the Prairie King (Outlaw)
+      创造   ·   music/stardew/cowboy_outlawsong.ogg
+
+081   1:29   草原王者历险记（地面）  /  Journey of the Prairie King (Overworld)
+      创造   ·   music/stardew/cowboy_overworld.ogg
+
+082   0:32   草原王者历险记（亡灵）  /  Journey of the Prairie King (Undead)
+      创造   ·   music/stardew/cowboy_undead.ogg
+
+083   1:12   祝尼魔赛车（恐怖大帆船）  /  Junimo Kart (Ghastly Galleon)
+      创造、末地、龙战   ·   music/stardew/junimokart_ghostmusic.ogg
+
+084   0:58   祝尼魔赛车（荧光菇洞穴）  /  Junimo Kart (Glowshroom Grotto)
+      创造   ·   music/stardew/junimokart_mushroommusic.ogg
+
+085   0:40   祝尼魔赛车（巨怪压顶）  /  Junimo Kart (Slomp's Stomp)
+      创造   ·   music/stardew/junimokart_slimemusic.ogg
+
+086   0:58   祝尼魔赛车（宝石海巨人）  /  Junimo Kart (The Gem Sea Giant)
+      创造   ·   music/stardew/junimokart_whalemusic.ogg
+
+087   1:40   祝尼魔赛车（主题曲）  /  Junimo Kart (Title Theme)
+      创造   ·   music/stardew/junimokart.ogg
+
+088   0:52   读取存档  /  Load Game
+      菜单   ·   music/stardew/title_night.ogg
+
+089   2:08   矿井（探索未知的访客）  /  Mines (A Visitor To The Unknown)
+      创造、下界、末地、太空   ·   music/stardew/near_the_planet_core.ogg
+
+090   1:44   矿井（危险！）  /  Mines (Danger!)
+      创造、下界、龙战   ·   music/stardew/tribal.ogg
+
+091   1:55   矿井（冻骨木琴）  /  Mines (Marimba Of Frozen Bone)
+      创造、下界   ·   music/stardew/xor.ogg
+
+092   3:00   矿井（熔岩居民）  /  Mines (The Lava Dwellers)
+      创造、下界、龙战   ·   music/stardew/of_dwarves.ogg
+
+093   0:27   电影院（闭院时间）  /  Movie Theater (Closing Time)
+      创造   ·   music/stardew/movietheaterafter.ogg
+
+094   0:32   音乐盒之歌（小音乐盒）  /  Music Box Song (Small Music Box)
+      创造   ·   music/stardew/tinymusicbox.ogg
+
+095   0:32   火山口之谜  /  Mystery Of The Caldera
+      创造、下界   ·   music/stardew/caldera.ogg
+
+096   0:28   钢琴独奏  /  Piano Solo
+      创造   ·   records/chirp.ogg
+
+097   0:25   山姆的吉他乱奏  /  Sam's Acoustic Noodling
+      创造   ·   music/stardew/sam_acoustic2.ogg
+
+098   1:05   山姆的乐队（蓝草）  /  Sam's Band (Bluegrass)
+      创造   ·   records/mellohi.ogg
+
+099   1:06   山姆的乐队（电子）  /  Sam's Band (Electronic)
+      创造   ·   records/wait.ogg
+
+100   1:04   山姆的乐队（重金属）  /  Sam's Band (Heavy)
+      创造   ·   records/stal.ogg
+
+101   1:07   山姆的乐队（流行）  /  Sam's Band (Pop)
+      创造   ·   records/strad.ogg
+
+102   1:16   万灵节  /  Spirit's Eve Festival
+      创造、末地   ·   music/stardew/spirits_eve.ogg
+
+103   3:01   永远的星露谷  /  Stardew Valley Forever
+      终幕   ·   music/stardew/end_credits.ogg
+
+104   2:26   星露谷序曲  /  Stardew Valley Overture
+      菜单   ·   music/menu/menu1.ogg
+
+105   0:35   饕餮洞穴  /  The Gourmand's Cave
+      创造   ·   music/stardew/frogcave.ogg
+
+106   0:24   小提琴独奏  /  Violin Solo
+      创造   ·   music/stardew/gusviolin.ogg
+
+107   2:52   火山矿场（遗忘的世界）  /  Volcano Mines (Forgotten World)
+      创造、下界、龙战   ·   music/stardew/volcanomines2.ogg
+
+108   2:48   火山矿场（熔火胶冻）  /  Volcano Mines (Molten Jelly)
+      创造、下界、龙战   ·   music/game/end/boss.ogg
+
+109   0:40   温布斯主题  /  Wumbus' Theme
+      创造   ·   music/stardew/movie_wumbus.ogg

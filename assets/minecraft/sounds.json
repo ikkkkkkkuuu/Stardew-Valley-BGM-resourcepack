@@ -1,0 +1,1184 @@
+{
+  "music.menu": {
+    "category": "music",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:music/menu/menu1",
+        "stream": true,
+        "weight": 5,
+        "volume": 0.787
+      },
+      {
+        "name": "minecraft:music/stardew/title_night",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/menu/menu2",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/menu/menu3",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/menu/menu4",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/creative/creative1",
+        "stream": true,
+        "volume": 0.973
+      }
+    ]
+  },
+  "music.game": {
+    "category": "music",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:music/game/calm1",
+        "stream": true,
+        "weight": 5,
+        "volume": 0.884
+      },
+      {
+        "name": "minecraft:music/game/calm2",
+        "stream": true,
+        "weight": 5,
+        "volume": 0.991
+      },
+      {
+        "name": "minecraft:music/game/calm3",
+        "stream": true,
+        "weight": 5,
+        "volume": 0.852
+      },
+      {
+        "name": "minecraft:music/game/hal1",
+        "stream": true,
+        "weight": 5
+      },
+      {
+        "name": "minecraft:music/game/hal2",
+        "stream": true,
+        "weight": 5
+      },
+      {
+        "name": "minecraft:music/game/hal3",
+        "stream": true,
+        "weight": 5
+      },
+      {
+        "name": "minecraft:music/game/hal4",
+        "stream": true,
+        "weight": 5,
+        "volume": 0.984
+      },
+      {
+        "name": "minecraft:music/game/nuance1",
+        "stream": true,
+        "weight": 5
+      },
+      {
+        "name": "minecraft:music/game/nuance2",
+        "stream": true,
+        "weight": 5
+      },
+      {
+        "name": "minecraft:music/game/piano1",
+        "stream": true,
+        "weight": 5
+      },
+      {
+        "name": "minecraft:music/game/piano2",
+        "stream": true,
+        "weight": 5
+      },
+      {
+        "name": "minecraft:music/game/piano3",
+        "stream": true,
+        "weight": 5
+      },
+      {
+        "name": "minecraft:music/stardew/islandmusic",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:records/11",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music/game/creative/creative1",
+        "stream": true,
+        "weight": 4,
+        "volume": 0.973
+      },
+      {
+        "name": "minecraft:music/stardew/night_market",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music/stardew/woodstheme",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music/menu/menu4",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music/menu/menu2",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music/game/creative/creative3",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music/game/creative/creative4",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music/stardew/wavy",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music/stardew/emilytheme",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music/stardew/movie_nature",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:records/mall",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:records/far",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:records/13",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:records/cat",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/christmastheme",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/menu/menu3",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/flowerdance",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/fallfest",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/stardew/wizardsong",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/wedding",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/ticktock",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/starshoot",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:records/ward",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/game/creative/creative6",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/game/creative/creative2",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/marnieshop",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/marlonstheme",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/librarytheme",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/junimostarsong",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/stardew/kindadumbautumn",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/jaunty",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/event1",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/game/creative/creative5",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/event2",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:records/blocks",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/shanetheme",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/emilydream",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/game/end/credits",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/submarine_song",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/mermaidsong",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/sam_acoustic1",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/harveys_theme_jazz",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/movie_classic",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/movietheater",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/sunroom",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/fieldofficetentmusic",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/sad_kid",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/pirate_theme",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/sappypiano",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/game/nether/nether1",
+        "stream": true,
+        "weight": 3,
+        "volume": 0.952
+      },
+      {
+        "name": "minecraft:music/game/nether/nether3",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/game/nether/nether4",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/stardew/overcast",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/stardew/cloth",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/game/nether/nether2",
+        "stream": true,
+        "weight": 2,
+        "volume": 0.935
+      }
+    ]
+  },
+  "music.game.creative": {
+    "category": "music",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:music/game/calm1",
+        "stream": true,
+        "weight": 5,
+        "volume": 0.884
+      },
+      {
+        "name": "minecraft:music/game/calm2",
+        "stream": true,
+        "weight": 5,
+        "volume": 0.991
+      },
+      {
+        "name": "minecraft:music/game/calm3",
+        "stream": true,
+        "weight": 5,
+        "volume": 0.852
+      },
+      {
+        "name": "minecraft:records/mall",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:records/far",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:records/13",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/aerobics",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/piano1",
+        "stream": true,
+        "weight": 5
+      },
+      {
+        "name": "minecraft:music/game/piano2",
+        "stream": true,
+        "weight": 5
+      },
+      {
+        "name": "minecraft:music/game/piano3",
+        "stream": true,
+        "weight": 5
+      },
+      {
+        "name": "minecraft:music/stardew/near_the_planet_core",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/game/hal1",
+        "stream": true,
+        "weight": 5
+      },
+      {
+        "name": "minecraft:music/game/hal2",
+        "stream": true,
+        "weight": 5
+      },
+      {
+        "name": "minecraft:music/game/hal3",
+        "stream": true,
+        "weight": 5
+      },
+      {
+        "name": "minecraft:music/game/hal4",
+        "stream": true,
+        "weight": 5,
+        "volume": 0.984
+      },
+      {
+        "name": "minecraft:music/game/nuance1",
+        "stream": true,
+        "weight": 5
+      },
+      {
+        "name": "minecraft:music/game/nuance2",
+        "stream": true,
+        "weight": 5
+      },
+      {
+        "name": "minecraft:records/cat",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/christmastheme",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/cloth",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/menu/menu2",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music/stardew/of_dwarves",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/menu/menu3",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/flowerdance",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/fallfest",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/game/nether/nether4",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/stardew/xor",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/stardew/wizardsong",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/woodstheme",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music/stardew/wedding",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/tribal",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/stardew/tinymusicbox",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/ticktock",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/starshoot",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/game/creative/creative1",
+        "stream": true,
+        "weight": 4,
+        "volume": 0.973
+      },
+      {
+        "name": "minecraft:music/stardew/spirits_eve",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:records/ward",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:records/wait",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:records/stal",
+        "stream": true,
+        "weight": 3,
+        "volume": 0.774
+      },
+      {
+        "name": "minecraft:music/menu/menu4",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music/game/nether/nether3",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/stardew/sampractice",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/creative/creative6",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/sadpiano",
+        "stream": true
+      },
+      {
+        "name": "minecraft:records/strad",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/game/creative/creative2",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/overcast",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/game/creative/creative4",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music/stardew/marnieshop",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/marlonstheme",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/librarytheme",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/junimostarsong",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/stardew/kindadumbautumn",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/jaunty",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:records/mellohi",
+        "stream": true,
+        "weight": 3,
+        "volume": 0.997
+      },
+      {
+        "name": "minecraft:music/stardew/gusviolin",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/event1",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/game/creative/creative5",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/event2",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:records/chirp",
+        "stream": true
+      },
+      {
+        "name": "minecraft:records/blocks",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/game/creative/creative3",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music/stardew/desolate",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/nether/nether1",
+        "stream": true,
+        "weight": 3,
+        "volume": 0.952
+      },
+      {
+        "name": "minecraft:music/stardew/cowboy_overworld",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/stardew/cowboy_outlawsong",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/stardew/cowboy_undead",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/end/end",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/game/nether/nether2",
+        "stream": true,
+        "weight": 2,
+        "volume": 0.935
+      },
+      {
+        "name": "minecraft:music/stardew/wavy",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music/stardew/shanetheme",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/emilytheme",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music/stardew/emilydance",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/stardew/emilydream",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/game/end/credits",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/night_market",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music/stardew/submarine_song",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/mermaidsong",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/sam_acoustic1",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/sam_acoustic2",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/harveys_theme_jazz",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/movie_classic",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/movie_nature",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music/stardew/movie_wumbus",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/movietheater",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/movietheaterafter",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/crane_game",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/junimokart",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/stardew/junimokart_mushroommusic",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/stardew/junimokart_slimemusic",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/junimokart_whalemusic",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/stardew/junimokart_ghostmusic",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/stardew/crane_game_fast",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/sunroom",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/islandmusic",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music/stardew/fieldofficetentmusic",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/end/boss",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/stardew/volcanomines2",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "minecraft:music/stardew/caldera",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/frogcave",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/sad_kid",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/pirate_theme",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:records/11",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music/stardew/archaeo",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/sappypiano",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/bigdrums",
+        "stream": true
+      }
+    ]
+  },
+  "music.game.nether": {
+    "category": "music",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:music/game/end/boss",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/volcanomines2",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/of_dwarves",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/tribal",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/near_the_planet_core",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/nether/nether1",
+        "stream": true,
+        "volume": 0.952
+      },
+      {
+        "name": "minecraft:music/game/nether/nether2",
+        "stream": true,
+        "volume": 0.935
+      },
+      {
+        "name": "minecraft:music/game/nether/nether3",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/cloth",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/xor",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/nether/nether4",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/overcast",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/caldera",
+        "stream": true
+      }
+    ]
+  },
+  "music.game.end": {
+    "category": "music",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:records/ward",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/near_the_planet_core",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/emilydream",
+        "stream": true
+      },
+      {
+        "name": "minecraft:records/blocks",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/nether/nether1",
+        "stream": true,
+        "volume": 0.952
+      },
+      {
+        "name": "minecraft:music/stardew/wizardsong",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/creative/creative4",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/submarine_song",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/nether/nether4",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/spirits_eve",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/junimokart_ghostmusic",
+        "stream": true
+      }
+    ]
+  },
+  "music.game.end.dragon": {
+    "category": "music",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:music/game/end/boss",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/volcanomines2",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/tribal",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/of_dwarves",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/end/end",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/junimokart_ghostmusic",
+        "stream": true
+      }
+    ]
+  },
+  "music.game.end.credits": {
+    "category": "music",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:music/stardew/end_credits",
+        "stream": true
+      }
+    ]
+  },
+  "records.mall": {
+    "category": "record",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:records/mall",
+        "stream": true
+      }
+    ]
+  },
+  "records.far": {
+    "category": "record",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:records/far",
+        "stream": true
+      }
+    ]
+  },
+  "records.13": {
+    "category": "record",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:records/13",
+        "stream": true
+      }
+    ]
+  },
+  "records.cat": {
+    "category": "record",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:records/cat",
+        "stream": true
+      }
+    ]
+  },
+  "records.ward": {
+    "category": "record",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:records/ward",
+        "stream": true
+      }
+    ]
+  },
+  "records.wait": {
+    "category": "record",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:records/wait",
+        "stream": true
+      }
+    ]
+  },
+  "records.stal": {
+    "category": "record",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:records/stal",
+        "stream": true,
+        "volume": 0.774
+      }
+    ]
+  },
+  "records.strad": {
+    "category": "record",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:records/strad",
+        "stream": true
+      }
+    ]
+  },
+  "records.mellohi": {
+    "category": "record",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:records/mellohi",
+        "stream": true,
+        "volume": 0.997
+      }
+    ]
+  },
+  "records.chirp": {
+    "category": "record",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:records/chirp",
+        "stream": true
+      }
+    ]
+  },
+  "records.blocks": {
+    "category": "record",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:records/blocks",
+        "stream": true
+      }
+    ]
+  },
+  "records.11": {
+    "category": "record",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:records/11",
+        "stream": true
+      }
+    ]
+  }
+}

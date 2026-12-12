@@ -1,0 +1,190 @@
+{
+  "music.nether.nether_wastes": {
+    "category": "music",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:music/game/end/boss",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/volcanomines2",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/of_dwarves",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/tribal",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/near_the_planet_core",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/nether/nether1",
+        "stream": true,
+        "volume": 0.952
+      },
+      {
+        "name": "minecraft:music/game/nether/nether2",
+        "stream": true,
+        "volume": 0.935
+      },
+      {
+        "name": "minecraft:music/game/nether/nether3",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/cloth",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/xor",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/nether/nether4",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/overcast",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/caldera",
+        "stream": true
+      }
+    ]
+  },
+  "music.nether.crimson_forest": {
+    "category": "music",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:music/game/end/boss",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/of_dwarves",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/tribal",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/cloth",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/nether/nether1",
+        "stream": true,
+        "volume": 0.952
+      },
+      {
+        "name": "minecraft:music/stardew/marlonstheme",
+        "stream": true
+      }
+    ]
+  },
+  "music.nether.warped_forest": {
+    "category": "music",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:music/stardew/volcanomines2",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/game/nether/nether3",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/overcast",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/wizardsong",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/nether/nether4",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/frogcave",
+        "stream": true
+      }
+    ]
+  },
+  "music.nether.soul_sand_valley": {
+    "category": "music",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:music/game/nether/nether2",
+        "stream": true,
+        "volume": 0.935
+      },
+      {
+        "name": "minecraft:music/stardew/near_the_planet_core",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/xor",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/game/nether/nether4",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/spirits_eve",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/emilydream",
+        "stream": true
+      }
+    ]
+  },
+  "music.nether.basalt_deltas": {
+    "category": "music",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:music/game/end/boss",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/volcanomines2",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music/stardew/of_dwarves",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/tribal",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/caldera",
+        "stream": true
+      },
+      {
+        "name": "minecraft:music/stardew/xor",
+        "stream": true
+      }
+    ]
+  }
+}
